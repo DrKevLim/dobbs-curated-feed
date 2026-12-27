@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-26T20:08:15.752682+00:00",
-  "count": 92,
+  "generated_at": "2026-12-27T05:47:21.445876+00:00",
+  "count": 99,
   "sources": {
     "CodeBlue (Malaysia Health)": 10,
-    "Yahoo Top Stories (World)": 6,
-    "Malay Mail Money (Finance)": 5,
+    "Malay Mail (Malaysia)": 12,
+    "Yahoo Top Stories (World)": 7,
+    "Malay Mail Money (Finance)": 3,
     "Free Malaysia Today": 11,
-    "Malay Mail (Malaysia)": 11,
-    "BBC Sport (Sports)": 13,
-    "FMT Business (Finance)": 4,
-    "FMT Sports (Sports)": 1,
-    "Al Jazeera (Global)": 7,
+    "Malay Mail Sports (Sports)": 3,
+    "BBC Sport (Sports)": 21,
+    "Malaysiakini (EN News)": 1,
+    "FMT Business (Finance)": 3,
+    "Channel NewsAsia (Global)": 6,
+    "Al Jazeera (Global)": 8,
     "TechCrunch": 5,
-    "Straits Times World (Global)": 8,
     "CNBC Markets (Finance)": 4,
-    "Malaysiakini (EN News)": 2,
-    "Channel NewsAsia (Global)": 3,
+    "Straits Times World (Global)": 3,
     "The Verge": 2
   },
   "items": [
@@ -98,20 +98,36 @@
       ]
     },
     {
-      "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-      "link": "https://washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-26T11:00:00+00:00",
+      "title": "Abang Johari unveils expanded Sarawak Cabinet with 14 ministers, 32 deputies and dedicated digital ministry (VIDEO)",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/abang-johari-unveils-expanded-sarawak-cabinet-with-14-ministers-32-deputies-and-dedicated-digital-ministry-video/248608",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-27T02:43:00+00:00",
       "score": 20,
+      "matched": [
+        "policy(+3)",
+        "ministry(+2)",
+        "election(+2)",
+        "economy(+2)",
+        "ai(+3)",
+        "artificial intelligence(+3)",
+        "covid(+2)"
+      ]
+    },
+    {
+      "title": "Full list: Abang Johari takes energy, Uggah gets finance and Len Talif heads digital in new Sarawak Cabinet",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/full-list-abang-johari-takes-energy-uggah-gets-finance-and-len-talif-heads-digital-in-new-sarawak-cabinet/248620",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-27T04:22:00+00:00",
+      "score": 19,
       "matched": [
         "policy(+3)",
         "budget(+3)",
         "law(+3)",
-        "war(+3)",
-        "funding(+2)",
-        "launch(+2)",
-        "who(+2)"
+        "ministry(+2)",
+        "economy(+2)",
+        "artificial intelligence(+3)"
       ]
     },
     {
@@ -148,6 +164,21 @@
       ]
     },
     {
+      "title": "Lawmakers from both parties warn Trump against military intervention in Cuba",
+      "link": "https://www.politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-26T23:14:07+00:00",
+      "score": 14,
+      "matched": [
+        "policy(+3)",
+        "war(+3)",
+        "sanctions(+2)",
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
       "title": "AI-powered cyberattacks put global banks on high alert as hackers strike faster",
       "link": "https://www.malaymail.com/news/money/2026/12/26/ai-powered-cyberattacks-put-global-banks-on-high-alert-as-hackers-strike-faster/248568",
       "source": "Malay Mail Money (Finance)",
@@ -162,17 +193,47 @@
       ]
     },
     {
-      "title": "Kim Jong Un's teenage daughter hits the slopes as North Korea courts tourists",
-      "link": "https://www.yahoo.com/news/world/articles/north-koreas-kim-opens-ski-033759397.html",
+      "title": "Israeli military kills Hezbollah commander, group says",
+      "link": "https://www.yahoo.com/news/articles/israeli-military-says-struck-senior-193702130.html",
       "source": "Yahoo Top Stories (World)",
       "section": "World",
-      "published": "2026-12-26T03:37:59+00:00",
+      "published": "2026-12-27T04:49:58+00:00",
+      "score": 13,
+      "matched": [
+        "war(+3)",
+        "ceasefire(+3)",
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "S’wak DAP man’s GE16 call his personal view, says Chong",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/s-wak-dap-man-s-ge16-call-his-personal-view-says-chong",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T02:34:00+00:00",
       "score": 12,
       "matched": [
-        "policy(+3)",
-        "war(+3)",
-        "sanctions(+2)",
+        "urgent(+3)",
+        "parliament(+2)",
+        "election(+2)",
         "economy(+2)"
+      ]
+    },
+    {
+      "title": "Man City close gap on Arsenal with Newcastle win as Liverpool stumble again",
+      "link": "https://www.malaymail.com/news/sports/2026/12/27/man-city-close-gap-on-arsenal-with-newcastle-win-as-liverpool-stumble-again/248588",
+      "source": "Malay Mail Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-27T00:54:00+00:00",
+      "score": 12,
+      "matched": [
+        "who(+2)",
+        "premier league(+2)",
+        "champions league(+2)",
+        "liverpool(+1)",
+        "manchester united(+1)",
+        "arsenal(+1)"
       ]
     },
     {
@@ -190,6 +251,46 @@
       ]
     },
     {
+      "title": "Fatimah, Lee Kim Shin dropped from Sarawak Cabinet in reshuffle, to serve as advisers",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/fatimah-lee-kim-shin-dropped-from-sarawak-cabinet-in-reshuffle-to-serve-as-advisers/248624",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-27T04:58:00+00:00",
+      "score": 11,
+      "matched": [
+        "policy(+3)",
+        "law(+3)",
+        "ministry(+2)"
+      ]
+    },
+    {
+      "title": "Video evidence exists of fatal police shooting of Utah woman, police chief says",
+      "link": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-27T01:13:57+00:00",
+      "score": 11,
+      "matched": [
+        "policy(+3)",
+        "law(+3)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Israeli protest turns violent as Gadi Eisenkot warns against incitement",
+      "link": "https://www.yahoo.com/news/world/articles/israeli-leader-warns-against-immediate-193607124.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-26T19:36:07+00:00",
+      "score": 11,
+      "matched": [
+        "parliament(+2)",
+        "war(+3)",
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
       "title": "MOH Opens Permanent UF10 Route For Contract Pharmacists",
       "link": "https://codeblue.galencentre.org/2026/12/moh-opens-permanent-uf10-route-for-contract-pharmacists/",
       "source": "CodeBlue (Malaysia Health)",
@@ -204,42 +305,69 @@
       ]
     },
     {
-      "title": "Russian missiles hit Kyiv after Christmas truce ends, killing 1, hospitalizing 13",
-      "link": "https://www.yahoo.com/news/world/articles/russia-hits-kyiv-missiles-christmas-083247808.html",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-26T08:32:47+00:00",
-      "score": 10,
-      "matched": [
-        "ministry(+2)",
-        "war(+3)",
-        "ceasefire(+3)"
-      ]
-    },
-    {
-      "title": "Banking system strong, depositors’ savings safe, says BNM",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/banking-system-strong-depositors-savings-safe-says-bnm",
+      "title": "Abang Jo swaps finance for energy in expanded S’wak Cabinet",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/abang-jo-swaps-finance-for-energy-in-expanded-s-wak-cabinet",
       "source": "Free Malaysia Today",
       "section": "Malaysia",
-      "published": "2026-12-26T02:24:00+00:00",
+      "published": "2026-12-27T04:37:35+00:00",
       "score": 10,
       "matched": [
         "law(+3)",
-        "cybersecurity(+3)",
+        "economy(+2)",
         "who(+2)"
       ]
     },
     {
-      "title": "Putin reportedly orders Russia's 2nd-largest military draft in a decade",
-      "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+      "title": "Donnarumma to be ‘rested’ after latest howler in Man City win",
+      "link": "https://www.malaymail.com/news/sports/2026/12/27/donnarumma-to-be-rested-after-latest-howler-in-man-city-win/248590",
+      "source": "Malay Mail Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-27T01:00:00+00:00",
+      "score": 10,
+      "matched": [
+        "sanctions(+2)",
+        "who(+2)",
+        "premier league(+2)",
+        "arsenal(+1)"
+      ]
+    },
+    {
+      "title": "Penang Island City Council plans to use AI for early warnings of landslides, sinkholes",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/penang-island-city-council-plans-to-use-ai-for-early-warnings-of-landslides-sinkholes/248119",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-26T23:00:00+00:00",
+      "score": 10,
+      "matched": [
+        "ministry(+2)",
+        "ai(+3)",
+        "artificial intelligence(+3)"
+      ]
+    },
+    {
+      "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
+      "link": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
       "source": "Yahoo Top Stories (World)",
       "section": "World",
-      "published": "2026-12-25T23:22:46+00:00",
+      "published": "2026-12-26T15:24:19+00:00",
       "score": 10,
       "matched": [
         "ministry(+2)",
         "war(+3)",
         "ceasefire(+3)"
+      ]
+    },
+    {
+      "title": "PKR’s Kamil ‘sympathises’ with Umno ministers",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/pkr-s-kamil-sympathises-with-umno-ministers",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T05:15:09+00:00",
+      "score": 9,
+      "matched": [
+        "ministry(+2)",
+        "election(+2)",
+        "who(+2)"
       ]
     },
     {
@@ -251,19 +379,6 @@
       "score": 9,
       "matched": [
         "policy(+3)",
-        "court(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "MACC gets three more days to hold Malaysian diplomatic officer in Nepal worker fees graft probe",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/macc-gets-three-more-days-to-hold-malaysian-diplomatic-officer-in-nepal-worker-fees-graft-probe/248558",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T07:31:00+00:00",
-      "score": 9,
-      "matched": [
-        "corruption(+3)",
         "court(+2)",
         "who(+2)"
       ]
@@ -282,19 +397,6 @@
       ]
     },
     {
-      "title": "The legal battles that shaped 2026",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/the-legal-battles-that-shaped-2026",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T03:11:55+00:00",
-      "score": 9,
-      "matched": [
-        "court(+2)",
-        "election(+2)",
-        "breach(+3)"
-      ]
-    },
-    {
       "title": "UNFPA-Unicef Programme Hails MMC’s Prohibition Against Female Circumcision",
       "link": "https://codeblue.galencentre.org/2026/12/unfpa-unicef-programme-hails-mmcs-prohibition-against-female-circumcision/",
       "source": "CodeBlue (Malaysia Health)",
@@ -308,28 +410,101 @@
       ]
     },
     {
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "title": "Is the injury time out law flawed?",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport (Sports)",
       "section": "Sports",
-      "published": "2026-12-26T19:34:43+00:00",
-      "score": 7,
+      "published": "2026-12-27T00:10:58+00:00",
+      "score": 8,
       "matched": [
+        "law(+3)",
         "football(+1)",
-        "premier league(+2)",
         "liverpool(+1)"
       ]
     },
     {
-      "title": "JonBenét Ramsey 'would be thirty-six today,' family says on 30th anniversary",
-      "link": "https://www.yahoo.com/news/us/article/what-happened-to-jonbenet-ramsey-where-her-unsolved-killing-stands-30-years-later-161809348.html",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-26T16:18:09+00:00",
+      "title": "Zahid says BN returning to govt after audience with King, GE16 by June 2027",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/zahid-says-bn-returning-to-govt-after-audience-with-king-ge16-by-june-2027/248625",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-27T05:09:00+00:00",
       "score": 7,
       "matched": [
-        "who(+2)",
-        "cancer(+2)"
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Sarawak premier unveils expanded cabinet with 14 ministers, 32 deputies",
+      "link": "https://www.malaysiakini.com/news/917251-sarawak-premier-unveils-expanded-cabinet-with-14-ministers-32-deputies",
+      "source": "Malaysiakini (EN News)",
+      "section": "Malaysia",
+      "published": "2026-12-27T05:06:15+00:00",
+      "score": 7,
+      "matched": [
+        "ministry(+2)",
+        "economy(+2)"
+      ]
+    },
+    {
+      "title": "PAS assemblyman faces arrest warrant over alleged RM2m unpaid EPF contributions for football players",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/pas-assemblyman-faces-arrest-warrant-over-alleged-rm2m-unpaid-epf-contributions-for-football-players/248618",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-27T03:59:00+00:00",
+      "score": 7,
+      "matched": [
+        "court(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Hamzah will stay as opposition leader even if Umno joins opposition, say analysts",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/hamzah-will-stay-as-opposition-leader-even-if-umno-joins-opposition-say-analysts",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T02:00:00+00:00",
+      "score": 7,
+      "matched": [
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "‘Boring’ Christmas worth it for Man Utd survival, says Pochettino",
+      "link": "https://www.malaymail.com/news/sports/2026/12/27/boring-christmas-worth-it-for-man-utd-survival-says-pochettino/248599",
+      "source": "Malay Mail Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-27T01:47:00+00:00",
+      "score": 7,
+      "matched": [
+        "premier league(+2)",
+        "manchester united(+1)",
+        "chelsea(+1)"
+      ]
+    },
+    {
+      "title": "Elected Senate will curb patronage-driven appointments, say experts",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/elected-senate-will-curb-patronage-driven-appointments-say-experts",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T01:00:00+00:00",
+      "score": 7,
+      "matched": [
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Umno-PAS pact hinges on special assembly, says analyst",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/umno-pas-pact-hinges-on-special-assembly-says-analyst",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T00:00:00+00:00",
+      "score": 7,
+      "matched": [
+        "election(+2)",
+        "who(+2)"
       ]
     },
     {
@@ -357,18 +532,6 @@
       ]
     },
     {
-      "title": "Refugee children sing at Christmas to give back to Malaysia",
-      "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/26/refugee-children-sing-at-christmas-to-give-back-to-malaysia",
-      "source": "FMT Sports (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T01:00:00+00:00",
-      "score": 7,
-      "matched": [
-        "who(+2)",
-        "malaysia(+3)"
-      ]
-    },
-    {
       "title": "Over 91,000 Hectares Of Idle Agricultural Land In Peninsula, Labuan: Minister",
       "link": "https://codeblue.galencentre.org/2026/12/over-91000-hectares-of-idle-agricultural-land-in-peninsula-labuan-minister/",
       "source": "CodeBlue (Malaysia Health)",
@@ -382,59 +545,142 @@
       ]
     },
     {
-      "title": "Can the US block China’s access to AI chips?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+      "link": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-27T04:48:00+00:00",
+      "score": 6,
+      "matched": [
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "NGO calls for police action after dog’s leg allegedly severed",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/ngo-calls-for-police-action-after-dog-s-leg-allegedly-severed",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T03:19:38+00:00",
+      "score": 6,
+      "matched": [
+        "law(+3)"
+      ]
+    },
+    {
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
       "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-26T19:04:00+00:00",
+      "published": "2026-12-27T02:30:37+00:00",
+      "score": 6,
+      "matched": [
+        "war(+3)"
+      ]
+    },
+    {
+      "title": "Nearly 1,300 landslides since 2021, over 1,500 slopes at critical risk: Fire Dept sounds alarm as monsoon rains intensify",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/nearly-1300-landslides-since-2021-over-1500-slopes-at-critical-risk-fire-dept-sounds-alarm-as-monsoon-rains-intensify/248605",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-27T02:25:00+00:00",
+      "score": 6,
+      "matched": [
+        "corruption(+3)"
+      ]
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "link": "https://www.channelnewsasia.com/east-asia/sk-hynix-nvidia-supplier-chip-samsung-rivalry-data-centres-6737946",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-27T00:12:00+00:00",
       "score": 6,
       "matched": [
         "ai(+3)"
       ]
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-26T18:25:12+00:00",
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-27T00:10:52+00:00",
       "score": 6,
       "matched": [
-        "ai(+3)"
+        "football(+1)",
+        "premier league(+2)"
       ]
     },
     {
-      "title": "U.S. Navy warship spotted off Cuba as military plans drills near Guantánamo Bay",
-      "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-27T00:00:00+00:00",
+      "score": 6,
+      "matched": [
+        "war(+3)"
+      ]
+    },
+    {
+      "title": "DOJ asks for new judge in lawsuit over Trump's D.C. projects",
+      "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
       "source": "Yahoo Top Stories (World)",
       "section": "World",
-      "published": "2026-12-26T17:17:51+00:00",
+      "published": "2026-12-26T23:35:44+00:00",
       "score": 6,
       "matched": [
-        "war(+3)"
+        "court(+2)",
+        "who(+2)"
       ]
     },
     {
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-26T15:27:40+00:00",
+      "title": "Eight very high-risk Penang Hill slopes still await repairs pending funding, says state exco",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/eight-very-high-risk-penang-hill-slopes-still-await-repairs-pending-funding-says-state-exco/248118",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-26T23:00:00+00:00",
       "score": 6,
       "matched": [
-        "war(+3)"
+        "ministry(+2)",
+        "funding(+2)"
       ]
     },
     {
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-26T13:00:57+00:00",
+      "title": "Penang’s two city councils keep watch on 41 slopes during monsoon season",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/penangs-two-city-councils-keep-watch-on-41-slopes-during-monsoon-season/248120",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-26T23:00:00+00:00",
       "score": 6,
       "matched": [
-        "parliament(+2)",
-        "election(+2)"
+        "ministry(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T19:34:43+00:00",
+      "score": 6,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)",
+        "liverpool(+1)"
+      ]
+    },
+    {
+      "title": "JonBenét Ramsey 'would be thirty-six today,' family says on 30th anniversary",
+      "link": "https://www.yahoo.com/news/us/article/what-happened-to-jonbenet-ramsey-where-her-unsolved-killing-stands-30-years-later-161809348.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-26T16:18:09+00:00",
+      "score": 6,
+      "matched": [
+        "who(+2)",
+        "cancer(+2)"
       ]
     },
     {
@@ -474,155 +720,200 @@
       ]
     },
     {
-      "title": "Abang Jo: No meeting between GPS and BN, priority is govt’s stability (VIDEO)",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/abang-jo-no-meeting-between-gps-and-bn-priority-is-govts-stability-video/248551",
+      "title": "After meeting king, Zahid says he’ll return as DPM",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-27T05:06:00+00:00",
+      "score": 5,
+      "matched": [
+        "election(+2)"
+      ]
+    },
+    {
+      "title": "Tuan Ibrahim: PAS never sent reps to negotiate entry into Pakatan-led unity govt",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/tuan-ibrahim-pas-never-sent-reps-to-negotiate-entry-into-pakatan-led-unity-govt/248622",
       "source": "Malay Mail (Malaysia)",
       "section": "Malaysia",
-      "published": "2026-12-26T06:33:00+00:00",
-      "score": 6,
-      "matched": [
-        "parliament(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "The reasons behind Liverpool's curious running stats",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T06:25:23+00:00",
-      "score": 6,
-      "matched": [
-        "football(+1)",
-        "premier league(+2)",
-        "liverpool(+1)"
-      ]
-    },
-    {
-      "title": "Uncertainty over minister’s position not affecting operations, says Adam Adli",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/uncertainty-over-minister-s-position-not-affecting-operations-says-adam-adli",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T04:19:00+00:00",
-      "score": 6,
-      "matched": [
-        "ministry(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Higher Education Ministry running as usual despite uncertainty over minister’s position, says Adam Adli",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-education-ministry-running-as-usual-despite-uncertainty-over-ministers-position-says-adam-adli/248522",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T03:50:00+00:00",
-      "score": 6,
-      "matched": [
-        "ministry(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "NGO demands independent health checks on elephants in Japan zoo",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ngo-demands-independent-health-checks-on-elephants-in-japan-zoo",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T03:37:22+00:00",
-      "score": 6,
-      "matched": [
-        "ministry(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Ex-Rim rep Ghazale dies",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/ex-rim-rep-ghazale-dies",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T03:20:37+00:00",
-      "score": 6,
-      "matched": [
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T18:55:02+00:00",
+      "published": "2026-12-27T04:44:00+00:00",
       "score": 5,
       "matched": [
-        "football(+1)",
-        "manchester united(+1)"
+        "who(+2)"
       ]
     },
     {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-26T16:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "startup(+2)"
-      ]
-    },
-    {
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-26T15:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "startup(+2)"
-      ]
-    },
-    {
-      "title": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
-      "link": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
-      "source": "Straits Times World (Global)",
+      "title": "Wave of US military aircraft positioning near Cuba: Report",
+      "link": "https://www.channelnewsasia.com/world/us-military-aircraft-cuba-special-operations-6737971",
+      "source": "Channel NewsAsia (Global)",
       "section": "World",
-      "published": "2026-12-26T14:15:25+00:00",
+      "published": "2026-12-27T01:42:15+00:00",
       "score": 5,
       "matched": [
-        "who(+2)"
+        "launch(+2)"
       ]
     },
     {
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T23:02:03+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:47+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:25+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:20+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:14+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:09+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:06+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:00:02+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-26T21:30:32+00:00",
+      "score": 5,
+      "matched": [
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
       "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-26T13:13:59+00:00",
+      "published": "2026-12-26T21:25:48+00:00",
+      "score": 5,
+      "matched": [
+        "war(+3)"
+      ]
+    },
+    {
+      "title": "Israeli military says it struck senior Hezbollah member",
+      "link": "https://www.channelnewsasia.com/world/israel-military-strike-senior-hezbollah-member-6737841",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-26T20:43:34+00:00",
       "score": 5,
       "matched": [
         "ceasefire(+3)"
       ]
     },
     {
-      "title": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
-      "link": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-26T09:37:41+00:00",
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T20:21:21+00:00",
       "score": 5,
       "matched": [
-        "outbreak(+3)"
+        "football(+1)",
+        "liverpool(+1)",
+        "manchester united(+1)"
       ]
     },
     {
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T08:28:00+00:00",
+      "title": "Can the US block China’s access to AI chips?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-26T19:04:00+00:00",
       "score": 5,
       "matched": [
-        "who(+2)",
-        "football(+1)"
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-26T18:25:12+00:00",
+      "score": 5,
+      "matched": [
+        "ai(+3)"
       ]
     },
     {
@@ -661,143 +952,92 @@
       ]
     },
     {
-      "title": "Higher cyber threat alert doesn’t mean Malaysia’s financial system is paralysed, says cyber security group",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-cyber-threat-alert-doesnt-mean-malaysias-financial-system-is-paralysed-says-cyber-security-group/248542",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T05:21:00+00:00",
-      "score": 5,
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T22:37:30+00:00",
+      "score": 4,
       "matched": [
-        "ai(+3)"
+        "football(+1)",
+        "liverpool(+1)"
       ]
     },
     {
-      "title": "Johari Ghani: Upholding Agong’s order ‘a must’, after staying on as minister despite Umno decision",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/johari-ghani-upholding-agongs-order-a-must-after-staying-on-as-minister-despite-umno-decision/248532",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T04:44:00+00:00",
-      "score": 5,
-      "matched": [
-        "policy(+3)"
-      ]
-    },
-    {
-      "title": "Banking system remains strong, depositors' savings safe: BNM",
-      "link": "https://www.malaysiakini.com/news/917217-banking-system-remains-strong-depositors-savings-safe-bnm",
-      "source": "Malaysiakini (EN News)",
-      "section": "Malaysia",
-      "published": "2026-12-26T04:36:32+00:00",
-      "score": 5,
-      "matched": [
-        "cybersecurity(+3)"
-      ]
-    },
-    {
-      "title": "YOURSAY | Can AI do a better job than our politicians?",
-      "link": "https://www.malaysiakini.com/news/917206-yoursay-can-ai-do-a-better-job-than-our-politicians",
-      "source": "Malaysiakini (EN News)",
-      "section": "Malaysia",
-      "published": "2026-12-26T01:06:25+00:00",
-      "score": 5,
-      "matched": [
-        "ai(+3)"
-      ]
-    },
-    {
-      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-      "link": "https://www.straitstimes.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire",
-      "source": "Straits Times World (Global)",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-25T23:45:55+00:00",
-      "score": 5,
-      "matched": [
-        "ceasefire(+3)"
-      ]
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-25T23:25:29+00:00",
-      "score": 5,
-      "matched": [
-        "ai(+3)"
-      ]
-    },
-    {
-      "title": "What do Boxing Day results mean for title race?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckn99g435n4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T19:49:23+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "Rotherham apologise after music played as fan treated",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T19:27:08+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T19:22:15+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "Garnacho wants to leave Villa in January - Emery",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T16:51:39+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T16:28:27+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "Examiners warned to follow SOPs after teacher seen marking SPM papers at cinema",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/examiners-warned-to-follow-sops-after-teacher-seen-marking-spm-papers-at-cinema",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T13:44:00+00:00",
+      "published": "2026-12-26T22:19:57+00:00",
       "score": 4,
       "matched": [
         "who(+2)"
       ]
     },
     {
-      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "title": "Commentary: It’s time to socially exile the ‘speakerphone set’ and their secondhand noise",
+      "link": "https://www.channelnewsasia.com/commentary/noise-public-transport-music-phone-secondhand-smoke-6735906",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-26T22:00:00+00:00",
+      "score": 4,
+      "matched": [
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "OSCE agrees four-year plan for future chairs, Switzerland says",
+      "link": "https://www.straitstimes.com/world/europe/osce-agrees-four-year-plan-for-future-chairs-switzerland-says",
+      "source": "Straits Times World (Global)",
+      "section": "World",
+      "published": "2026-12-26T21:35:23+00:00",
+      "score": 4,
+      "matched": [
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport (Sports)",
       "section": "Sports",
-      "published": "2026-12-26T12:17:02+00:00",
+      "published": "2026-12-26T21:16:32+00:00",
+      "score": 4,
+      "matched": [
+        "football(+1)",
+        "liverpool(+1)"
+      ]
+    },
+    {
+      "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T20:22:07+00:00",
+      "score": 4,
+      "matched": [
+        "football(+1)",
+        "liverpool(+1)"
+      ]
+    },
+    {
+      "title": "Gomez unsure why he was asked to leave pitch",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T20:19:36+00:00",
+      "score": 4,
+      "matched": [
+        "football(+1)",
+        "liverpool(+1)"
+      ]
+    },
+    {
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T18:55:02+00:00",
       "score": 4,
       "matched": [
         "football(+1)",
@@ -805,91 +1045,36 @@
       ]
     },
     {
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-26T16:00:00+00:00",
+      "score": 4,
+      "matched": [
+        "startup(+2)"
+      ]
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-26T15:00:00+00:00",
+      "score": 4,
+      "matched": [
+        "startup(+2)"
+      ]
+    },
+    {
+      "title": "7 killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, official says",
+      "link": "https://www.straitstimes.com/world/middle-east/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+      "source": "Straits Times World (Global)",
       "section": "World",
-      "published": "2026-12-26T11:35:49+00:00",
+      "published": "2026-12-26T14:15:25+00:00",
       "score": 4,
       "matched": [
         "who(+2)"
-      ]
-    },
-    {
-      "title": "Police seek public’s help to locate man reported missing in Sungai Bakap",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/police-seek-publics-help-to-locate-man-reported-missing-in-sungai-bakap/248577",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T11:28:00+00:00",
-      "score": 4,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "CTE-BKE bus incident: Family of driver who died after being shot by police asks for help to repatriate body",
-      "link": "https://www.channelnewsasia.com/singapore/bus-driver-family-recover-body-bke-cte-chase-police-expressway-6737516",
-      "source": "Channel NewsAsia (Global)",
-      "section": "World",
-      "published": "2026-12-26T10:46:00+00:00",
-      "score": 4,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Body of man reported missing found floating in Klang lake",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/body-of-man-reported-missing-found-floating-in-klang-lake",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T09:10:00+00:00",
-      "score": 4,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Missing man in his 60s found dead in Klang lake two days after he was last seen",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/missing-man-in-his-60s-found-dead-in-klang-lake-two-days-after-he-was-last-seen/248564",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T08:48:00+00:00",
-      "score": 4,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Repeated Sabah claim serves no meaningful purpose, Hajiji tells Manila",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/repeated-sabah-claim-serves-no-meaningful-purpose-hajiji-tells-manila",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-26T08:45:00+00:00",
-      "score": 4,
-      "matched": [
-        "ministry(+2)"
-      ]
-    },
-    {
-      "title": "Immigration system back up after nationwide glitch causes massive queues at checkpoints",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-back-up-after-nationwide-glitch-causes-massive-queues-at-checkpoints/248561",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T07:49:00+00:00",
-      "score": 4,
-      "matched": [
-        "ministry(+2)"
-      ]
-    },
-    {
-      "title": "Respect King’s decree, put national interest first, Amanah’s Khalid tells Umno and BN",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/26/respect-kings-decree-put-national-interest-first-amanahs-khalid-tells-umno-and-bn/248556",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-26T07:16:00+00:00",
-      "score": 4,
-      "matched": [
-        "election(+2)"
       ]
     },
     {
@@ -904,17 +1089,6 @@
       ]
     },
     {
-      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
-      "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-26T06:26:52+00:00",
-      "score": 4,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
       "title": "Bursa Malaysia eyes positive year-end finish as institutional buying keeps stocks afloat",
       "link": "https://www.malaymail.com/news/money/2026/12/26/bursa-malaysia-eyes-positive-year-end-finish-as-institutional-buying-keeps-stocks-afloat/248548",
       "source": "Malay Mail Money (Finance)",
@@ -926,118 +1100,89 @@
       ]
     },
     {
-      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/26/china-s-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
-      "source": "FMT Business (Finance)",
-      "section": "Finance",
-      "published": "2026-12-26T01:39:16+00:00",
-      "score": 4,
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-27T05:06:12+00:00",
+      "score": 3,
+      "matched": []
+    },
+    {
+      "title": "Nine women killed in crowd crush before French rapper’s show in Cameroon",
+      "link": "https://www.straitstimes.com/world/nine-women-killed-in-crowd-crush-before-french-rappers-show-in-cameroon",
+      "source": "Straits Times World (Global)",
+      "section": "World",
+      "published": "2026-12-27T05:03:00+00:00",
+      "score": 3,
+      "matched": []
+    },
+    {
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-27T04:11:01+00:00",
+      "score": 3,
+      "matched": []
+    },
+    {
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-27T03:55:34+00:00",
+      "score": 3,
+      "matched": []
+    },
+    {
+      "title": "‘Too much trouble’: Why Japan is walking away from its new year traditions",
+      "link": "https://www.channelnewsasia.com/east-asia/japan-new-year-traditions-rising-costs-6738056",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-27T03:52:03+00:00",
+      "score": 3,
+      "matched": []
+    },
+    {
+      "title": "What do Boxing Day results mean for title race?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckn99g435n4xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T19:49:23+00:00",
+      "score": 3,
       "matched": [
-        "who(+2)"
+        "football(+1)"
       ]
     },
     {
-      "title": "China’s high-tech sector bucks investment slump as foreign capital surges 26.5pc in 2026",
-      "link": "https://www.malaymail.com/news/money/2026/12/26/chinas-high-tech-sector-bucks-investment-slump-as-foreign-capital-surges-265pc-in-2026/248507",
-      "source": "Malay Mail Money (Finance)",
-      "section": "Finance",
-      "published": "2026-12-26T01:36:00+00:00",
-      "score": 4,
+      "title": "Rotherham apologise after music played as fan treated",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-26T19:27:08+00:00",
+      "score": 3,
       "matched": [
-        "ministry(+2)"
+        "football(+1)"
       ]
-    },
-    {
-      "title": "US military repositions key aircraft near Cuba: AFP analysis",
-      "link": "https://www.straitstimes.com/world/us-military-repositions-key-aircraft-near-cuba-afp-analysis",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-26T19:55:50+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-26T19:31:34+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Man reports killing his family, as three children, one adult die in Florida mass stabbing",
-      "link": "https://www.straitstimes.com/world/united-states/three-children-one-adult-killed-in-florida-mass-stabbing",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-26T19:17:17+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
-      "link": "https://www.channelnewsasia.com/world/israel-strike-gaza-kill-nine-child-6737801",
-      "source": "Channel NewsAsia (Global)",
-      "section": "World",
-      "published": "2026-12-26T19:14:09+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Israeli father says army’s admission it killed his hostage son reopens ‘raw wound’",
-      "link": "https://www.straitstimes.com/world/middle-east/israeli-father-says-armys-admission-it-killed-his-hostage-son-reopens-raw-wound",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-26T19:01:32+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-26T18:44:12+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Mexico seizes 1.2 tonnes of cocaine in Pacific waters, amid US pressure",
-      "link": "https://www.straitstimes.com/world/mexico-seizes-1-2-tonnes-of-cocaine-in-pacific-waters-amid-us-pressure",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-26T18:37:40+00:00",
-      "score": 3,
-      "matched": []
-    },
-    {
-      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
-      "link": "https://www.channelnewsasia.com/world/hezbollah-longest-protest-beirut-airport-6737771",
-      "source": "Channel NewsAsia (Global)",
-      "section": "World",
-      "published": "2026-12-26T18:30:21+00:00",
-      "score": 3,
-      "matched": []
     },
     {
       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
       "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
       "source": "CNBC Markets (Finance)",
       "section": "Finance",
-      "published": "2026-12-26T17:15:53+00:00",
-      "score": 3,
+      "published": "2026-12-26T21:04:40+00:00",
+      "score": 2,
       "matched": []
     },
     {
-      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-26T10:13:49+00:00",
-      "score": 3,
-      "matched": [
-        "football(+1)"
-      ]
+      "title": "It’s a tough time for influencers",
+      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-26T20:56:38+00:00",
+      "score": 2,
+      "matched": []
     },
     {
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
@@ -1081,24 +1226,6 @@
       "source": "FMT Business (Finance)",
       "section": "Finance",
       "published": "2026-12-26T08:51:00+00:00",
-      "score": 2,
-      "matched": []
-    },
-    {
-      "title": "Still waiting for Maybank2u to come back online? Bank extends downtime indefinitely, slashes daily transfer limits by up to 70pc",
-      "link": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533",
-      "source": "Malay Mail Money (Finance)",
-      "section": "Finance",
-      "published": "2026-12-26T04:49:00+00:00",
-      "score": 2,
-      "matched": []
-    },
-    {
-      "title": "A look back at the European unicorns of 2026",
-      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-25T23:45:00+00:00",
       "score": 2,
       "matched": []
     }
