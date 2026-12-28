@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-28T06:38:01.113552+00:00",
-  "count": 115,
+  "generated_at": "2026-12-28T19:02:26.726171+00:00",
+  "count": 120,
   "sources": {
     "CodeBlue (Malaysia Health)": 10,
     "Yahoo Top Stories (World)": 11,
-    "FMT Business (Finance)": 13,
-    "Malay Mail Money (Finance)": 4,
-    "Malay Mail (Malaysia)": 8,
-    "Free Malaysia Today": 15,
-    "Malay Mail Sports (Sports)": 4,
+    "Malay Mail Money (Finance)": 6,
+    "FMT Business (Finance)": 14,
+    "CNBC Markets (Finance)": 4,
+    "Free Malaysia Today": 11,
+    "Malay Mail (Malaysia)": 12,
+    "Straits Times World (Global)": 3,
+    "FMT Sports (Sports)": 5,
+    "BBC Sport (Sports)": 14,
+    "The Verge": 8,
+    "Malay Mail Sports (Sports)": 5,
+    "TechCrunch": 6,
     "Malaysiakini (EN News)": 1,
-    "Channel NewsAsia (Global)": 3,
-    "Al Jazeera (Global)": 5,
-    "BBC Sport (Sports)": 19,
-    "CNBC Markets (Finance)": 7,
-    "Straits Times World (Global)": 5,
-    "TechCrunch": 8,
-    "The Verge": 2
+    "Channel NewsAsia (Global)": 4,
+    "Al Jazeera (Global)": 6
   },
   "items": [
     {
@@ -25,7 +26,7 @@
       "source": "CodeBlue (Malaysia Health)",
       "section": "Health",
       "published": "2026-12-28T02:27:56+00:00",
-      "score": 39,
+      "score": 38,
       "matched": [
         "policy(+3)",
         "ministry(+2)",
@@ -49,7 +50,7 @@
       "source": "CodeBlue (Malaysia Health)",
       "section": "Health",
       "published": "2026-12-28T02:00:00+00:00",
-      "score": 38,
+      "score": 37,
       "matched": [
         "ministry(+2)",
         "who(+2)",
@@ -145,20 +146,53 @@
       ]
     },
     {
-      "title": "Singapore charges Megaspeed with conspiring to illegally transfer Nvidia chips",
-      "link": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-financial-crimes-042801553.html",
+      "title": "Democrats plan probes of Trump from the Epstein files to the East Wing ballroom",
+      "link": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
       "source": "Yahoo Top Stories (World)",
       "section": "World",
-      "published": "2026-12-28T04:28:01+00:00",
-      "score": 21,
+      "published": "2026-12-27T22:00:00+00:00",
+      "score": 20,
       "matched": [
+        "policy(+3)",
         "law(+3)",
-        "ministry(+2)",
+        "corruption(+3)",
         "court(+2)",
         "ai(+3)",
-        "breach(+3)",
-        "acquisition(+3)",
+        "funding(+2)",
         "who(+2)"
+      ]
+    },
+    {
+      "title": "U.S. strikes on Cuba draw international criticism and raise legal questions",
+      "link": "https://www.yahoo.com/news/articles/world-reacts-us-military-strikes-091123446.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T14:21:16+00:00",
+      "score": 19,
+      "matched": [
+        "policy(+3)",
+        "law(+3)",
+        "ministry(+2)",
+        "war(+3)",
+        "breach(+3)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Kenanga expects OPR hike to 3pc in early 2027, sees Malaysia’s economy growing 5pc",
+      "link": "https://www.malaymail.com/news/money/2026/12/28/kenanga-expects-opr-hike-to-3pc-in-early-2027-sees-malaysias-economy-growing-5pc/248743",
+      "source": "Malay Mail Money (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T07:37:00+00:00",
+      "score": 19,
+      "matched": [
+        "policy(+3)",
+        "ministry(+2)",
+        "election(+2)",
+        "inflation(+2)",
+        "economy(+2)",
+        "ai(+3)",
+        "artificial intelligence(+3)"
       ]
     },
     {
@@ -184,7 +218,7 @@
       "source": "FMT Business (Finance)",
       "section": "Finance",
       "published": "2026-12-28T03:01:00+00:00",
-      "score": 18,
+      "score": 17,
       "matched": [
         "law(+3)",
         "ministry(+2)",
@@ -200,7 +234,7 @@
       "source": "FMT Business (Finance)",
       "section": "Finance",
       "published": "2026-12-28T02:50:10+00:00",
-      "score": 18,
+      "score": 17,
       "matched": [
         "breaking(+3)",
         "policy(+3)",
@@ -226,18 +260,17 @@
       ]
     },
     {
-      "title": "Trump now says he won't sign chip export control bill, but will allow it to become law",
-      "link": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-27T22:15:12+00:00",
-      "score": 17,
+      "title": "China says US trade policies undermine interests of own allies",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T11:12:00+00:00",
+      "score": 15,
       "matched": [
-        "policy(+3)",
         "law(+3)",
         "ministry(+2)",
         "ai(+3)",
-        "funding(+2)",
+        "artificial intelligence(+3)",
         "who(+2)"
       ]
     },
@@ -247,29 +280,13 @@
       "source": "FMT Business (Finance)",
       "section": "Finance",
       "published": "2026-12-28T01:23:41+00:00",
-      "score": 16,
+      "score": 15,
       "matched": [
         "policy(+3)",
         "law(+3)",
         "inflation(+2)",
         "ai(+3)",
         "who(+2)"
-      ]
-    },
-    {
-      "title": "Fadillah: Sarawak Cabinet reshuffle a strategic move to ensure continuity, speed up development",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/fadillah-sarawak-cabinet-reshuffle-a-strategic-move-to-ensure-continuity-speed-up-development/248685",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-28T00:52:00+00:00",
-      "score": 16,
-      "matched": [
-        "law(+3)",
-        "parliament(+2)",
-        "ministry(+2)",
-        "economy(+2)",
-        "who(+2)",
-        "covid(+2)"
       ]
     },
     {
@@ -289,12 +306,97 @@
       ]
     },
     {
+      "title": "Asian stocks sink as Trump allows US chip bill to become law",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T08:34:00+00:00",
+      "score": 14,
+      "matched": [
+        "policy(+3)",
+        "law(+3)",
+        "war(+3)",
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "Iran dismisses U.S. proposal of direct talks to 'prepare ground for another attack'",
+      "link": "https://uk.news.yahoo.com/iran-dismisses-us-proposal-direct-120648229.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T17:16:46+00:00",
+      "score": 13,
+      "matched": [
+        "law(+3)",
+        "ministry(+2)",
+        "war(+3)",
+        "sanctions(+2)"
+      ]
+    },
+    {
+      "title": "Stocks falter on chip worries, US attack on Cuba lifts dollar",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/stocks-falter-on-chip-worries-us-attack-on-cuba-lifts-dollar",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T11:59:00+00:00",
+      "score": 13,
+      "matched": [
+        "policy(+3)",
+        "law(+3)",
+        "ai(+3)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "The Supreme Court is about to face a very different Washington",
+      "link": "https://washingtonpost.com/politics/2026/12/28/emboldened-congressional-democrats-are-eager-reshape-supreme-court/",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T11:00:00+00:00",
+      "score": 13,
+      "matched": [
+        "law(+3)",
+        "court(+2)",
+        "election(+2)",
+        "launch(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "A new group of Democratic doctors entering Congress plan to challenge RFK Jr.",
+      "link": "https://thehill.com/policy/healthcare/6281928-incoming-democratic-doctors-congress/",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T11:00:00+00:00",
+      "score": 13,
+      "matched": [
+        "policy(+3)",
+        "who(+2)",
+        "outbreak(+3)",
+        "vaccine(+3)"
+      ]
+    },
+    {
+      "title": "New U.S. chip export curbs face pushback from Europe, as China warns that it'll hit back",
+      "link": "https://www.yahoo.com/news/us/articles/know-us-chip-export-curbs-102843719.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T10:28:43+00:00",
+      "score": 13,
+      "matched": [
+        "law(+3)",
+        "ministry(+2)",
+        "ai(+3)",
+        "artificial intelligence(+3)"
+      ]
+    },
+    {
       "title": "Hackers breached Samsung Electronics’ systems by infiltrating vendor",
       "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor",
       "source": "FMT Business (Finance)",
       "section": "Finance",
       "published": "2026-12-28T02:19:33+00:00",
-      "score": 14,
+      "score": 13,
       "matched": [
         "parliament(+2)",
         "artificial intelligence(+3)",
@@ -303,46 +405,30 @@
       ]
     },
     {
-      "title": "Iran prioritises military spending as war squeezes finances",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/27/iran-prioritises-military-spending-as-war-squeezes-finances",
-      "source": "FMT Business (Finance)",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "source": "CNBC Markets (Finance)",
       "section": "Finance",
-      "published": "2026-12-27T13:17:00+00:00",
-      "score": 14,
-      "matched": [
-        "budget(+3)",
-        "parliament(+2)",
-        "war(+3)",
-        "inflation(+2)",
-        "funding(+2)"
-      ]
-    },
-    {
-      "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
-      "link": "https://www.yahoo.com/news/politics/articles/student-backed-professor-radomir-saicic-210432064.html",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-28T03:22:47+00:00",
-      "score": 13,
-      "matched": [
-        "law(+3)",
-        "corruption(+3)",
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "‘I clocked in today, that answers everything’: Saifuddin Nasution takes over rural ministry despite BN’s return to Cabinet",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/i-clocked-in-today-that-answers-everything-saifuddin-nasution-takes-over-rural-ministry-despite-bns-return-to-cabinet/248707",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-28T03:25:00+00:00",
+      "published": "2026-12-28T17:31:11+00:00",
       "score": 12,
       "matched": [
-        "ministry(+2)",
-        "corruption(+3)",
-        "funding(+2)",
-        "who(+2)"
+        "breaking(+3)",
+        "policy(+3)",
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "Apex court blocks enforcement of S$1mil judgment against insurer",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/apex-court-blocks-enforcement-of-s-1mil-judgment-against-malaysian-insurer",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T06:35:00+00:00",
+      "score": 12,
+      "matched": [
+        "policy(+3)",
+        "law(+3)",
+        "parliament(+2)",
+        "court(+2)"
       ]
     },
     {
@@ -360,39 +446,168 @@
       ]
     },
     {
-      "title": "Lawmakers from both parties warn Trump against military action in Cuba",
-      "link": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-27T21:54:45+00:00",
+      "title": "Penang detects data breach in state admin system",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/penang-detects-data-breach-in-state-admin-system",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T13:55:00+00:00",
       "score": 11,
       "matched": [
-        "war(+3)",
-        "sanctions(+2)",
-        "launch(+2)",
+        "cybersecurity(+3)",
+        "breach(+3)",
         "who(+2)"
       ]
     },
     {
-      "title": "Ukraine says its own missiles hit a Russian missile-parts plant for the first time",
-      "link": "https://www.cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-27T18:21:18+00:00",
+      "title": "Tiong King Sing: PDP sought Sarawak Cabinet ministerial post for Henry Jinep, but Abang Johari had final say",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/tiong-king-sing-pdp-sought-sarawak-cabinet-ministerial-post-for-henry-jinep-but-abang-johari-had-final-say/248786",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T12:20:00+00:00",
       "score": 11,
       "matched": [
-        "urgent(+3)",
-        "policy(+3)",
-        "war(+3)"
+        "law(+3)",
+        "ministry(+2)",
+        "election(+2)",
+        "who(+2)"
       ]
     },
     {
-      "title": "Henry’s resignation could weaken PDP’s Bidayuh appeal",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/henry-s-resignation-could-weaken-pdp-s-bidayuh-appeal-says-analyst",
+      "title": "Johor Umno leaders welcome Agong’s call for ministers, deputies to resume duties",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/johor-umno-leaders-welcome-agong-s-call-for-ministers-deputies-to-resume-duties",
       "source": "Free Malaysia Today",
       "section": "Malaysia",
-      "published": "2026-12-28T02:00:00+00:00",
+      "published": "2026-12-28T11:21:00+00:00",
+      "score": 11,
+      "matched": [
+        "law(+3)",
+        "parliament(+2)",
+        "economy(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+      "link": "https://www.straitstimes.com/world/cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers",
+      "source": "Straits Times World (Global)",
+      "section": "World",
+      "published": "2026-12-28T18:30:33+00:00",
       "score": 10,
+      "matched": [
+        "war(+3)",
+        "funding(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Trump says Fed is 'enemy' and insists U.S. must be allowed to borrow cheaply",
+      "link": "https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T16:26:24+00:00",
+      "score": 10,
+      "matched": [
+        "policy(+3)",
+        "inflation(+2)",
+        "economy(+2)"
+      ]
+    },
+    {
+      "title": "Rehda: Unsold homes in Malaysia do not necessarily signal property oversupply",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/rehda-unsold-homes-in-malaysia-do-not-necessarily-signal-property-oversupply/248724",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T13:00:00+00:00",
+      "score": 10,
+      "matched": [
+        "policy(+3)",
+        "ministry(+2)",
+        "acquisition(+3)"
+      ]
+    },
+    {
+      "title": "South Korea mounts ‘all-out efforts’ to fix errors in homegrown AI service",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T09:54:31+00:00",
+      "score": 10,
+      "matched": [
+        "ministry(+2)",
+        "ai(+3)",
+        "artificial intelligence(+3)"
+      ]
+    },
+    {
+      "title": "At 16, Vikneswaran begs so his nephews and nieces don’t go hungry",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/at-16-vikneswaran-begs-so-his-nephews-and-nieces-dont-go-hungry",
+      "source": "FMT Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-27T23:30:00+00:00",
+      "score": 10,
+      "matched": [
+        "law(+3)",
+        "who(+2)",
+        "malaysia(+3)"
+      ]
+    },
+    {
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T16:21:26+00:00",
+      "score": 9,
+      "matched": [
+        "ai(+3)",
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T15:13:10+00:00",
+      "score": 9,
+      "matched": [
+        "law(+3)",
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "Standard Chartered’s online banking hit by outages in Asia",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/standard-chartered-online-banking-hit-by-outages-in-asia",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T14:01:26+00:00",
+      "score": 9,
+      "matched": [
+        "artificial intelligence(+3)",
+        "cybersecurity(+3)"
+      ]
+    },
+    {
+      "title": "PDP supreme council to decide on Henry’s resignation, says Tiong",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/pdp-supreme-council-to-decide-on-henry-s-resignation-says-tiong",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T12:43:00+00:00",
+      "score": 9,
+      "matched": [
+        "law(+3)",
+        "ministry(+2)",
+        "election(+2)"
+      ]
+    },
+    {
+      "title": "Henry denies quitting as PDP No 2 out of disappointment",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/henry-denies-quitting-as-pdp-no-2-out-of-disappointment",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T08:52:00+00:00",
+      "score": 9,
       "matched": [
         "law(+3)",
         "ministry(+2)",
@@ -405,113 +620,12 @@
       "source": "Malay Mail Sports (Sports)",
       "section": "Sports",
       "published": "2026-12-28T01:17:00+00:00",
-      "score": 10,
+      "score": 9,
       "matched": [
         "who(+2)",
         "premier league(+2)",
         "champions league(+2)",
         "chelsea(+1)"
-      ]
-    },
-    {
-      "title": "China completes US trade barrier probes",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/27/china-completes-us-trade-barrier-probes",
-      "source": "FMT Business (Finance)",
-      "section": "Finance",
-      "published": "2026-12-27T10:49:00+00:00",
-      "score": 10,
-      "matched": [
-        "law(+3)",
-        "ministry(+2)",
-        "artificial intelligence(+3)"
-      ]
-    },
-    {
-      "title": "AI-powered hack hits over 50 Chinese payment firms",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/27/ai-powered-hack-hits-over-50-chinese-payment-firms",
-      "source": "FMT Business (Finance)",
-      "section": "Finance",
-      "published": "2026-12-27T09:52:00+00:00",
-      "score": 10,
-      "matched": [
-        "ai(+3)",
-        "cybersecurity(+3)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Bursa snaps three-day winning streak at open",
-      "link": "https://www.malaymail.com/news/money/2026/12/28/bursa-snaps-three-day-winning-streak-at-open/248704",
-      "source": "Malay Mail Money (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T02:53:00+00:00",
-      "score": 9,
-      "matched": [
-        "ai(+3)",
-        "artificial intelligence(+3)"
-      ]
-    },
-    {
-      "title": "Maybank Singapore says cybersecurity breach led to S$227,000 in unauthorised transfers",
-      "link": "https://www.malaysiakini.com/news/917283-maybank-singapore-says-cybersecurity-breach-led-to-s227000-in-unauthorised-transfers",
-      "source": "Malaysiakini (EN News)",
-      "section": "Malaysia",
-      "published": "2026-12-28T01:59:33+00:00",
-      "score": 9,
-      "matched": [
-        "cybersecurity(+3)",
-        "breach(+3)"
-      ]
-    },
-    {
-      "title": "Bursa opens lower after three-day winning streak",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/bursa-opens-lower-after-three-day-winning-streak",
-      "source": "FMT Business (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T01:37:00+00:00",
-      "score": 9,
-      "matched": [
-        "ai(+3)",
-        "artificial intelligence(+3)"
-      ]
-    },
-    {
-      "title": "Fixed-term Parliament Act risks shifting politicking behind closed doors, says analyst",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/fixed-term-parliament-act-risks-shifting-politicking-behind-closed-doors-says-analyst",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-28T01:00:00+00:00",
-      "score": 9,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Malaysia is lowering its adoption age limit from 21 to 18: What prospective parents need to know",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/malaysia-is-lowering-its-adoption-age-limit-from-21-to-18-what-prospective-parents-need-to-know/247468",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-27T23:00:00+00:00",
-      "score": 9,
-      "matched": [
-        "law(+3)",
-        "ministry(+2)",
-        "court(+2)"
-      ]
-    },
-    {
-      "title": "Israel’s central bank governor Yaron announces resignation",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/27/israel-s-central-bank-governor-yaron-announces-resignation",
-      "source": "FMT Business (Finance)",
-      "section": "Finance",
-      "published": "2026-12-27T15:06:00+00:00",
-      "score": 9,
-      "matched": [
-        "budget(+3)",
-        "economy(+2)",
-        "covid(+2)"
       ]
     },
     {
@@ -528,23 +642,23 @@
       ]
     },
     {
-      "title": "CNA Explains: Sharing AI-doctored images as a joke? Here’s when it could be illegal",
-      "link": "https://www.channelnewsasia.com/singapore/cna-explains-ai-doctor-photos-court-6731771",
-      "source": "Channel NewsAsia (Global)",
+      "title": "Palestinian death toll from Gaza war reaches 75,000, Gaza’s health ministry says",
+      "link": "https://www.straitstimes.com/world/middle-east/palestinian-death-toll-from-gaza-war-reaches-75000",
+      "source": "Straits Times World (Global)",
       "section": "World",
-      "published": "2026-12-28T04:03:00+00:00",
+      "published": "2026-12-28T17:07:52+00:00",
       "score": 8,
       "matched": [
-        "court(+2)",
-        "ai(+3)"
+        "ministry(+2)",
+        "war(+3)"
       ]
     },
     {
-      "title": "At least 6 people hospitalized and 1 arrested after shooting at Calif. Sikh temple",
-      "link": "https://www.usatoday.com/story/news/nation/2026/12/27/sikh-temple-shooting-california--live/93392823007/",
+      "title": "Investigation underway after shooting at California Sikh temple leaves 6 injured",
+      "link": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
       "source": "Yahoo Top Stories (World)",
       "section": "World",
-      "published": "2026-12-28T03:45:31+00:00",
+      "published": "2026-12-28T17:01:40+00:00",
       "score": 8,
       "matched": [
         "law(+3)",
@@ -552,15 +666,199 @@
       ]
     },
     {
-      "title": "Vance asked Iran for direct talks 3 weeks ago, senior Tehran official says",
-      "link": "https://ca.news.yahoo.com/us-asked-iran-direct-talks-202525727.html",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-28T02:41:39+00:00",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-28T15:00:00+00:00",
       "score": 8,
       "matched": [
-        "war(+3)",
-        "sanctions(+2)"
+        "cybersecurity(+3)",
+        "startup(+2)"
+      ]
+    },
+    {
+      "title": "'Congratulations and thank you': Cubans in Miami celebrate U.S. strikes on Cuba",
+      "link": "https://www.yahoo.com/news/us/articles/congratulations-thank-cubans-miami-celebrate-134531271.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T13:45:31+00:00",
+      "score": 8,
+      "matched": [
+        "policy(+3)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Japan’s Sumitomo Mitsui plans to acquire India’s Yes Bank",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/japan-s-sumitomo-mitsui-plans-to-acquire-india-s-yes-bank",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T13:37:00+00:00",
+      "score": 8,
+      "matched": [
+        "economy(+2)",
+        "acquisition(+3)"
+      ]
+    },
+    {
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T12:00:00+00:00",
+      "score": 8,
+      "matched": [
+        "urgent(+3)",
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "GPS backs King’s decree, has not discussed GE16 preparations, says Nanta",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/gps-backs-kings-decree-has-not-discussed-ge16-preparations-says-nanta/248772",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T10:43:00+00:00",
+      "score": 8,
+      "matched": [
+        "parliament(+2)",
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Istana Negara statement calls Zahid’s credibility into question",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/istana-negara-statement-calls-zahid-s-credibility-into-question",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T10:37:00+00:00",
+      "score": 8,
+      "matched": [
+        "parliament(+2)",
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Malaysia's Maybank says cybersecurity breach in Singapore 'localised'",
+      "link": "https://www.malaysiakini.com/news/917328-malaysias-maybank-says-cybersecurity-breach-in-singapore-localised",
+      "source": "Malaysiakini (EN News)",
+      "section": "Malaysia",
+      "published": "2026-12-28T10:02:31+00:00",
+      "score": 8,
+      "matched": [
+        "cybersecurity(+3)",
+        "breach(+3)"
+      ]
+    },
+    {
+      "title": "Umno: King’s ‘status quo’ decree means all party ministers, deputies stay in federal govt",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/umno-kings-status-quo-decree-means-all-party-ministers-deputies-stay-in-federal-govt/248757",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T09:00:00+00:00",
+      "score": 8,
+      "matched": [
+        "parliament(+2)",
+        "election(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Ipoh’s Taman Arkid flood woes being addressed in phases, says Jelapang rep",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/ipohs-taman-arkid-flood-woes-being-addressed-in-phases-says-jelapang-rep/248735",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T07:03:00+00:00",
+      "score": 8,
+      "matched": [
+        "parliament(+2)",
+        "ministry(+2)",
+        "funding(+2)"
+      ]
+    },
+    {
+      "title": "Bursa snaps three-day winning streak at open",
+      "link": "https://www.malaymail.com/news/money/2026/12/28/bursa-snaps-three-day-winning-streak-at-open/248704",
+      "source": "Malay Mail Money (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T02:53:00+00:00",
+      "score": 8,
+      "matched": [
+        "ai(+3)",
+        "artificial intelligence(+3)"
+      ]
+    },
+    {
+      "title": "Bursa opens lower after three-day winning streak",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/bursa-opens-lower-after-three-day-winning-streak",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T01:37:00+00:00",
+      "score": 8,
+      "matched": [
+        "ai(+3)",
+        "artificial intelligence(+3)"
+      ]
+    },
+    {
+      "title": "Difficult for Anwar to retain support of Umno MPs without Zahid",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/difficult-for-anwar-to-retain-support-of-umno-mps-without-zahid",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T14:58:00+00:00",
+      "score": 7,
+      "matched": [
+        "court(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T12:30:00+00:00",
+      "score": 7,
+      "matched": [
+        "ai(+3)",
+        "startup(+2)"
+      ]
+    },
+    {
+      "title": "Japan’s Sumitomo Mitsui plans US$6.15b acquisition of India’s Yes Bank",
+      "link": "https://www.malaymail.com/news/money/2026/12/28/japans-sumitomo-mitsui-plans-us615b-acquisition-of-indias-yes-bank/248779",
+      "source": "Malay Mail Money (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T11:35:00+00:00",
+      "score": 7,
+      "matched": [
+        "economy(+2)",
+        "acquisition(+3)"
+      ]
+    },
+    {
+      "title": "Missing fisherman taken by crocodile in Lahad Datu found dead on third day of search",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/missing-fisherman-taken-by-crocodile-in-lahad-datu-found-dead-on-third-day-of-search/248763",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T09:39:00+00:00",
+      "score": 7,
+      "matched": [
+        "law(+3)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Henry Jinep denies sulking, says PDP deputy president post exit aimed at protecting party’s image",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/henry-jinep-denies-sulking-says-pdp-deputy-president-post-exit-aimed-at-protecting-partys-image/248751",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T08:30:00+00:00",
+      "score": 7,
+      "matched": [
+        "law(+3)",
+        "election(+2)"
       ]
     },
     {
@@ -569,7 +867,7 @@
       "source": "FMT Business (Finance)",
       "section": "Finance",
       "published": "2026-12-28T02:30:38+00:00",
-      "score": 8,
+      "score": 7,
       "matched": [
         "policy(+3)",
         "inflation(+2)"
@@ -581,7 +879,7 @@
       "source": "Malay Mail Sports (Sports)",
       "section": "Sports",
       "published": "2026-12-28T01:15:00+00:00",
-      "score": 8,
+      "score": 7,
       "matched": [
         "who(+2)",
         "premier league(+2)",
@@ -594,7 +892,7 @@
       "source": "Malay Mail Sports (Sports)",
       "section": "Sports",
       "published": "2026-12-28T01:12:00+00:00",
-      "score": 8,
+      "score": 7,
       "matched": [
         "premier league(+2)",
         "champions league(+2)",
@@ -607,7 +905,7 @@
       "source": "Malay Mail Sports (Sports)",
       "section": "Sports",
       "published": "2026-12-28T01:09:00+00:00",
-      "score": 8,
+      "score": 7,
       "matched": [
         "premier league(+2)",
         "manchester united(+1)",
@@ -616,138 +914,16 @@
       ]
     },
     {
-      "title": "PM Anwar vows to keep channelling national revenue to the people, fix long-neglected schools and clinics",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/pm-anwar-vows-to-keep-channelling-national-revenue-to-the-people-fix-long-neglected-schools-and-clinics/248680",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-28T00:40:00+00:00",
-      "score": 8,
-      "matched": [
-        "corruption(+3)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Zahid overstepped bounds in GE16 claim, says Puad",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/zahid-overstepped-bounds-in-ge16-claim-says-puad",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T11:21:00+00:00",
-      "score": 8,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Muhyiddin’s ex-aide doubts Zahid’s claim Agong wants GE16 held by June",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/muhyiddin-s-ex-aide-doubts-zahid-s-claim-king-wants-ge16-held-by-june",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T09:30:00+00:00",
-      "score": 8,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Who is Zahid to speak for Agong, says PKR MP",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/who-is-zahid-to-speak-for-agong-says-pkr-mp",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T08:52:00+00:00",
-      "score": 8,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Anthony Loke: Putrajaya mulls monthly RTS Link pass for Malaysians commuting daily to Singapore",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/anthony-loke-putrajaya-mulls-monthly-rts-link-pass-for-malaysians-commuting-daily-to-singapore/248729",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-28T06:13:00+00:00",
+      "title": "When a 10-minute school run takes 2 hours",
+      "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/28/when-a-10-minute-school-run-takes-2-hours",
+      "source": "FMT Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T00:30:00+00:00",
       "score": 7,
       "matched": [
-        "ministry(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "11 Sarawak ministers, 33 deputies sworn in",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/11-sarawak-ministers-33-deputies-sworn-in",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-28T05:37:18+00:00",
-      "score": 7,
-      "matched": [
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Saifuddin takes over Zahid’s ministry, lets clock-in speak for itself",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/saifuddin-takes-over-zahid-s-ministry-lets-clock-in-speak-for-itself",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-28T04:17:00+00:00",
-      "score": 7,
-      "matched": [
-        "ministry(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Media camp outside Istana Pasir Pelangi in the drizzle as Anwar set to meet King over political situation",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/media-camp-outside-istana-pasir-pelangi-in-the-drizzle-as-anwar-set-to-meet-king-over-political-situation/248705",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-28T02:56:00+00:00",
-      "score": 7,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)"
-      ]
-    },
-    {
-      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-28T02:04:35+00:00",
-      "score": 7,
-      "matched": [
-        "economy(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Mitra to pay early education subsidy straight to B40 Indian parents from 2027, not kindergartens",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/mitra-to-pay-early-education-subsidy-straight-to-b40-indian-parents-from-2027-not-kindergartens/248697",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-28T01:37:00+00:00",
-      "score": 7,
-      "matched": [
-        "ministry(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Zahid risks placing palace in middle of partisan politics, says analyst",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/zahid-risks-placing-palace-in-middle-of-partisan-politics-says-analyst",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-28T01:30:00+00:00",
-      "score": 7,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)"
+        "court(+2)",
+        "who(+2)",
+        "football(+1)"
       ]
     },
     {
@@ -764,140 +940,281 @@
       ]
     },
     {
-      "title": "At 16, Vikneswaran begs so his nephews and nieces don’t go hungry",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/at-16-vikneswaran-begs-so-his-nephews-and-nieces-dont-go-hungry",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T23:30:00+00:00",
+      "title": "How life shaped Jared Lee’s labour of love, ‘Hajat Ali’",
+      "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/28/how-life-shaped-jared-lee-s-labour-of-love-hajat-ali",
+      "source": "FMT Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-27T23:00:00+00:00",
       "score": 7,
       "matched": [
-        "law(+3)",
-        "who(+2)"
+        "who(+2)",
+        "cancer(+2)",
+        "indonesia(+1)"
       ]
     },
     {
-      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "source": "CNBC Markets (Finance)",
-      "section": "Finance",
-      "published": "2026-12-27T22:45:36+00:00",
-      "score": 7,
+      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T17:40:29+00:00",
+      "score": 6,
       "matched": [
-        "war(+3)",
-        "who(+2)"
+        "football(+1)",
+        "champions league(+2)"
       ]
     },
     {
-      "title": "Man arrested in killing of 19-year-old during suspected road-rage incident in Minnesota",
-      "link": "https://abcnews.com/US/arrest-made-suspected-minnesota-road-rage-shooting-killed/story?id=139193815",
-      "source": "Yahoo Top Stories (World)",
+      "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+      "link": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121",
+      "source": "Channel NewsAsia (Global)",
       "section": "World",
-      "published": "2026-12-27T18:31:24+00:00",
-      "score": 7,
-      "matched": [
-        "law(+3)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Anwar takes swipe at leaders over ‘thousand-ringgit slippers’",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/anwar-takes-swipe-at-leaders-over-thousand-ringgit-slippers",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T14:30:00+00:00",
-      "score": 7,
-      "matched": [
-        "corruption(+3)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
-      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-      "source": "CNBC Markets (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T06:00:01+00:00",
+      "published": "2026-12-28T17:16:57+00:00",
       "score": 6,
       "matched": [
         "ai(+3)"
       ]
     },
     {
-      "title": "Trump calls Taiwan part of China in social media post",
-      "link": "https://www.straitstimes.com/world/united-states/trump-calls-taiwan-part-of-china-in-social-media-post",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-28T04:18:06+00:00",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T17:16:06+00:00",
       "score": 6,
       "matched": [
         "ai(+3)"
       ]
     },
     {
-      "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
-      "link": "https://www.straitstimes.com/world/europe/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass",
-      "source": "Straits Times World (Global)",
+      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-28T04:07:26+00:00",
-      "score": 6,
-      "matched": [
-        "ceasefire(+3)"
-      ]
-    },
-    {
-      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "source": "CNBC Markets (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T03:51:54+00:00",
-      "score": 6,
-      "matched": [
-        "ai(+3)"
-      ]
-    },
-    {
-      "title": "Ringgit opens marginally higher against US dollar as traders await Fed minutes",
-      "link": "https://www.malaymail.com/news/money/2026/12/28/ringgit-opens-marginally-higher-against-us-dollar-as-traders-await-fed-minutes/248692",
-      "source": "Malay Mail Money (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T01:19:00+00:00",
-      "score": 6,
-      "matched": [
-        "law(+3)"
-      ]
-    },
-    {
-      "title": "Kurup’s stance may weaken BN’s footing in Sabah, says Puad",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/kurup-s-stance-may-weaken-bn-s-footing-in-sabah-says-puad",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-28T01:11:00+00:00",
+      "published": "2026-12-28T17:00:00+00:00",
       "score": 6,
       "matched": [
         "policy(+3)"
       ]
     },
     {
-      "title": "CNA Now: SIA, Scoot to ban power banks exceeding 100Wh from Jan 1, plus other news as it happens",
-      "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-28-live-blog-6736331",
-      "source": "Channel NewsAsia (Global)",
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-28T01:02:00+00:00",
+      "published": "2026-12-28T16:53:12+00:00",
       "score": 6,
       "matched": [
-        "breaking(+3)"
+        "war(+3)"
       ]
     },
     {
-      "title": "Zahid’s move to pre-empt proper channels could trigger further political turmoil, says analyst",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/zahid-s-move-to-pre-empt-proper-channels-could-trigger-further-political-turmoil-says-analyst",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T15:46:39+00:00",
+      "score": 6,
+      "matched": [
+        "cybersecurity(+3)"
+      ]
+    },
+    {
+      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+      "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-28T15:34:24+00:00",
+      "score": 6,
+      "matched": [
+        "policy(+3)"
+      ]
+    },
+    {
+      "title": "Experts see US attack on Cuba as a violation of international law",
+      "link": "https://www.straitstimes.com/world/experts-see-us-attack-on-cuba-as-a-violation-of-international-law",
+      "source": "Straits Times World (Global)",
+      "section": "World",
+      "published": "2026-12-28T15:25:00+00:00",
+      "score": 6,
+      "matched": [
+        "law(+3)"
+      ]
+    },
+    {
+      "title": "Can Sudan’s war finally end in 2027?",
+      "link": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
+      "section": "World",
+      "published": "2026-12-28T14:37:38+00:00",
+      "score": 6,
+      "matched": [
+        "war(+3)"
+      ]
+    },
+    {
+      "title": "Trump says he will let export control bill become law without his signature",
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "source": "CNBC Markets (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T14:21:13+00:00",
+      "score": 6,
+      "matched": [
+        "law(+3)"
+      ]
+    },
+    {
+      "title": "Snap Insight: From Venezuela to Cuba, 2026 ends as it began – with US missiles",
+      "link": "https://www.channelnewsasia.com/commentary/us-cuba-strike-attack-cold-war-snap-insight-6739816",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-28T14:05:00+00:00",
+      "score": 6,
+      "matched": [
+        "war(+3)"
+      ]
+    },
+    {
+      "title": "Longer waiting times, worried customers at some Maybank branches after cyberattack",
+      "link": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-customers-long-waiting-times-bank-balance-6739741",
+      "source": "Channel NewsAsia (Global)",
+      "section": "World",
+      "published": "2026-12-28T13:54:00+00:00",
+      "score": 6,
+      "matched": [
+        "breach(+3)"
+      ]
+    },
+    {
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T12:00:00+00:00",
+      "score": 6,
+      "matched": [
+        "launch(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Anwar: Be truthful, don’t make own interpretation of Istana Negara statement",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-be-truthful-dont-make-own-interpretation-of-istana-negara-statement/248776",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T11:13:00+00:00",
+      "score": 6,
+      "matched": [
+        "parliament(+2)",
+        "economy(+2)"
+      ]
+    },
+    {
+      "title": "Anwar to announce minor Cabinet reshuffle in Ipoh tomorrow as King decrees govt status quo",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow-as-king-decrees-govt-status-quo/248764",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T09:52:00+00:00",
+      "score": 6,
+      "matched": [
+        "parliament(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Anwar to clarify Cabinet reshuffle tomorrow",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/anwar-to-clarify-cabinet-reshuffle-tomorrow",
       "source": "Free Malaysia Today",
       "section": "Malaysia",
-      "published": "2026-12-28T00:00:00+00:00",
+      "published": "2026-12-28T09:38:00+00:00",
+      "score": 6,
+      "matched": [
+        "parliament(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Man dies after saving two children from drowning at Sandakan waterfall",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/man-dies-after-saving-two-children-from-drowning-at-sandakan-waterfall/248759",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T09:06:00+00:00",
+      "score": 6,
+      "matched": [
+        "ministry(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Ex-IGP says defamation suit had nothing to do with contract extension",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/ex-igp-says-defamation-suit-had-nothing-to-do-with-contract-extension",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T08:30:00+00:00",
+      "score": 6,
+      "matched": [
+        "court(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Only PM can advise King on dissolving Parliament, says Loke after Zahid’s GE16 remarks",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/only-pm-can-advise-king-on-dissolving-parliament-says-loke-after-zahids-ge16-remarks/248748",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T08:16:00+00:00",
       "score": 6,
       "matched": [
         "parliament(+2)",
         "election(+2)"
+      ]
+    },
+    {
+      "title": "Govt mulls monthly pass for Malaysians using RTS Link",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/govt-mulls-monthly-pass-for-malaysians-using-rts-link",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T07:02:00+00:00",
+      "score": 6,
+      "matched": [
+        "ministry(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "JDT Racing Team celebrate double Asian title with home fans",
+      "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/28/jdt-racing-team-celebrate-double-asian-title-with-home-fans",
+      "source": "FMT Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T06:30:00+00:00",
+      "score": 6,
+      "matched": [
+        "malaysia(+3)",
+        "football(+1)"
+      ]
+    },
+    {
+      "title": "Anthony Loke: Putrajaya mulls monthly RTS Link pass for Malaysians commuting daily to Singapore",
+      "link": "https://www.malaymail.com/news/malaysia/2026/12/28/anthony-loke-putrajaya-mulls-monthly-rts-link-pass-for-malaysians-commuting-daily-to-singapore/248729",
+      "source": "Malay Mail (Malaysia)",
+      "section": "Malaysia",
+      "published": "2026-12-28T06:13:00+00:00",
+      "score": 6,
+      "matched": [
+        "ministry(+2)",
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "11 Sarawak ministers, 33 deputies sworn in",
+      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/11-sarawak-ministers-33-deputies-sworn-in",
+      "source": "Free Malaysia Today",
+      "section": "Malaysia",
+      "published": "2026-12-28T05:37:18+00:00",
+      "score": 6,
+      "matched": [
+        "election(+2)",
+        "who(+2)"
       ]
     },
     {
@@ -966,145 +1283,81 @@
       ]
     },
     {
-      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+      "title": "'We aren't finished': Trump warns about more potential strikes in Cuba",
+      "link": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T18:51:10+00:00",
+      "score": 5,
+      "matched": [
+        "launch(+2)"
+      ]
+    },
+    {
+      "title": "Democrats press Lutnick on TikTok settlement money shifted to Trump projects",
+      "link": "https://washingtonpost.com/politics/2026/12/28/democrats-press-answers-how-tiktok-money-was-shifted/",
+      "source": "Yahoo Top Stories (World)",
+      "section": "World",
+      "published": "2026-12-28T17:30:00+00:00",
+      "score": 5,
+      "matched": [
+        "who(+2)"
+      ]
+    },
+    {
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport (Sports)",
       "section": "Sports",
-      "published": "2026-12-27T21:09:17+00:00",
-      "score": 6,
+      "published": "2026-12-28T17:25:57+00:00",
+      "score": 5,
       "matched": [
         "football(+1)",
-        "premier league(+2)",
-        "arsenal(+1)"
+        "manchester united(+1)"
       ]
     },
     {
-      "title": "Trump seeks to ban Somalis from sending money from U.S. to Somalia",
-      "link": "https://www.yahoo.com/news/politics/articles/trump-seeks-ban-somalis-sending-172603046.html",
-      "source": "Yahoo Top Stories (World)",
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-27T20:48:40+00:00",
-      "score": 6,
+      "published": "2026-12-28T17:12:17+00:00",
+      "score": 5,
       "matched": [
-        "economy(+2)",
-        "who(+2)"
+        "economy(+2)"
       ]
     },
     {
-      "title": "Anwar needs a team capable of governing, not playing politics, says Mustapha",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/anwar-needs-a-team-capable-of-governing-not-playing-politics-says-mustapha",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T15:55:00+00:00",
-      "score": 6,
-      "matched": [
-        "election(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Experts push back after Howard Lutnick mocks climate science as a 'religion'",
-      "link": "https://www.usatoday.com/story/news/nation/2026/12/27/lutnick-climate-science-video-backlash/93349578007/",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-27T14:34:43+00:00",
-      "score": 6,
-      "matched": [
-        "who(+2)",
-        "covid(+2)"
-      ]
-    },
-    {
-      "title": "Sri Muda tragedy in 2021 a stark lesson in flood risk management, expert says after court ruling",
-      "link": "https://www.malaymail.com/news/malaysia/2026/12/27/sri-muda-tragedy-in-2021-a-stark-lesson-in-flood-risk-management-expert-says-after-court-ruling/248632",
-      "source": "Malay Mail (Malaysia)",
-      "section": "Malaysia",
-      "published": "2026-12-27T13:00:00+00:00",
-      "score": 6,
-      "matched": [
-        "court(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Historic Paris department store BHV shuts for good",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/27/historic-paris-department-store-bhv-shuts-for-good",
-      "source": "FMT Business (Finance)",
-      "section": "Finance",
-      "published": "2026-12-27T12:27:00+00:00",
-      "score": 6,
-      "matched": [
-        "court(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Bazar no more: Historic Paris department store BHV shuts for good",
-      "link": "https://www.malaymail.com/news/money/2026/12/27/bazar-no-more-historic-paris-department-store-bhv-shuts-for-good/248673",
-      "source": "Malay Mail Money (Finance)",
-      "section": "Finance",
-      "published": "2026-12-27T11:14:00+00:00",
-      "score": 6,
-      "matched": [
-        "court(+2)",
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Agong appoints ministers, dissolves Parliament on PM’s advice, says AGC",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/agong-appoints-ministers-dissolves-parliament-on-pm-s-advice-says-agc",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T10:40:00+00:00",
-      "score": 6,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)"
-      ]
-    },
-    {
-      "title": "Anwar to meet Agong tomorrow over GE16, Zahid’s return",
-      "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/anwar-to-meet-agong-tomorrow-over-ge16-zahid-s-return",
-      "source": "Free Malaysia Today",
-      "section": "Malaysia",
-      "published": "2026-12-27T08:23:00+00:00",
-      "score": 6,
-      "matched": [
-        "parliament(+2)",
-        "election(+2)"
-      ]
-    },
-    {
-      "title": "Over 1.2 tonnes of cannabis seized across 3 countries in Singapore-led operation",
-      "link": "https://www.channelnewsasia.com/singapore/12-tonnes-cannabis-seized-singapore-uk-thailand-6739061",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "link": "https://www.channelnewsasia.com/business/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-documents-show-6740106",
       "source": "Channel NewsAsia (Global)",
       "section": "World",
-      "published": "2026-12-28T04:23:52+00:00",
+      "published": "2026-12-28T17:07:31+00:00",
       "score": 5,
       "matched": [
-        "who(+2)"
+        "court(+2)"
       ]
     },
     {
-      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
       "source": "Al Jazeera (Global)",
       "section": "World",
-      "published": "2026-12-28T03:55:21+00:00",
+      "published": "2026-12-28T16:35:06+00:00",
       "score": 5,
       "matched": [
         "economy(+2)"
       ]
     },
     {
-      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-28T03:36:30+00:00",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "section": "Tech",
+      "published": "2026-12-28T16:00:00+00:00",
       "score": 5,
       "matched": [
-        "economy(+2)"
+        "startup(+2)"
       ]
     },
     {
@@ -1112,120 +1365,134 @@
       "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "source": "CNBC Markets (Finance)",
       "section": "Finance",
-      "published": "2026-12-28T02:29:02+00:00",
+      "published": "2026-12-28T14:33:25+00:00",
       "score": 5,
       "matched": [
         "inflation(+2)"
       ]
     },
     {
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "source": "CNBC Markets (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T02:01:54+00:00",
-      "score": 5,
-      "matched": [
-        "economy(+2)"
-      ]
-    },
-    {
-      "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-28T02:00:39+00:00",
-      "score": 5,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-      "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
-      "source": "CNBC Markets (Finance)",
-      "section": "Finance",
-      "published": "2026-12-28T01:54:58+00:00",
-      "score": 5,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "French AI start-up Mistral says security incident hit sandboxes",
-      "link": "https://www.straitstimes.com/world/europe/french-ai-start-up-mistral-says-security-incident-hit-sandboxes",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-28T00:33:00+00:00",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "section": "Tech",
+      "published": "2026-12-28T13:00:00+00:00",
       "score": 5,
       "matched": [
         "ai(+3)"
       ]
     },
     {
-      "title": "Ringgit edges higher against US dollar ahead of FOMC minutes release",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/ringgit-edges-higher-against-us-dollar-ahead-of-fomc-minutes-release",
-      "source": "FMT Business (Finance)",
+      "title": "2027 SEA Games venues to undergo dry runs six months before opening",
+      "link": "https://www.malaymail.com/news/sports/2026/12/28/2027-sea-games-venues-to-undergo-dry-runs-six-months-before-opening/248787",
+      "source": "Malay Mail Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T12:31:00+00:00",
+      "score": 5,
+      "matched": [
+        "sea games(+3)"
+      ]
+    },
+    {
+      "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T12:02:20+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Ringgit slips against US dollar as Cuba strikes fuel safe-haven demand",
+      "link": "https://www.malaymail.com/news/money/2026/12/28/ringgit-slips-against-us-dollar-as-cuba-strikes-fuel-safe-haven-demand/248773",
+      "source": "Malay Mail Money (Finance)",
       "section": "Finance",
-      "published": "2026-12-28T00:30:00+00:00",
+      "published": "2026-12-28T10:56:00+00:00",
       "score": 5,
       "matched": [
         "law(+3)"
       ]
     },
     {
-      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-      "source": "Al Jazeera (Global)",
-      "section": "World",
-      "published": "2026-12-28T00:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "war(+3)"
-      ]
-    },
-    {
-      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-      "link": "https://www.straitstimes.com/world/united-states/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-27T23:42:00+00:00",
-      "score": 5,
-      "matched": [
-        "cybersecurity(+3)"
-      ]
-    },
-    {
-      "title": "Trump to let chip export control bill become law without signing it",
-      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/trump-to-let-chip-export-control-bill-become-law-without-signing-it",
+      "title": "Ringgit ends lower on safe-haven demand",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/ringgit-ends-lower-on-safe-haven-demand",
       "source": "FMT Business (Finance)",
       "section": "Finance",
-      "published": "2026-12-27T23:16:24+00:00",
+      "published": "2026-12-28T10:53:00+00:00",
       "score": 5,
       "matched": [
         "law(+3)"
       ]
     },
     {
-      "title": "Trump says he will let export-control bill become law without his signature",
-      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "title": "Bursa Malaysia rises for fourth straight session on blue-chip buying",
+      "link": "https://www.malaymail.com/news/money/2026/12/28/bursa-malaysia-rises-for-fourth-straight-session-on-blue-chip-buying/248767",
+      "source": "Malay Mail Money (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T10:20:00+00:00",
+      "score": 5,
+      "matched": [
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "Bursa ends higher for fourth straight session on blue-chip buying",
+      "link": "https://www.freemalaysiatoday.com/category/business/2026/12/28/bursa-ends-higher-for-fourth-straight-session-on-blue-chip-buying",
+      "source": "FMT Business (Finance)",
+      "section": "Finance",
+      "published": "2026-12-28T09:40:00+00:00",
+      "score": 5,
+      "matched": [
+        "ai(+3)"
+      ]
+    },
+    {
+      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T08:46:22+00:00",
+      "score": 5,
+      "matched": [
+        "football(+1)",
+        "premier league(+2)"
+      ]
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T06:38:24+00:00",
+      "score": 5,
+      "matched": [
+        "who(+2)",
+        "football(+1)"
+      ]
+    },
+    {
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
       "source": "CNBC Markets (Finance)",
       "section": "Finance",
-      "published": "2026-12-27T22:58:31+00:00",
+      "published": "2026-12-28T06:00:01+00:00",
       "score": 5,
       "matched": [
-        "law(+3)"
+        "ai(+3)"
       ]
     },
     {
-      "title": "Trump says he won’t sign chips export control Bill but it will become law without him",
-      "link": "https://www.straitstimes.com/world/united-states/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
-      "source": "Straits Times World (Global)",
-      "section": "World",
-      "published": "2026-12-27T22:15:15+00:00",
+      "title": "Why you can still wake up tired after 8 hours in bed",
+      "link": "https://www.freemalaysiatoday.com/category/leisure/2026/12/28/why-you-can-still-wake-up-tired-after-8-hours-in-bed",
+      "source": "FMT Sports (Sports)",
+      "section": "Sports",
+      "published": "2026-12-28T04:20:00+00:00",
       "score": 5,
       "matched": [
-        "law(+3)"
+        "malaysia(+3)"
       ]
     },
     {
@@ -1275,216 +1542,32 @@
       ]
     },
     {
-      "title": "Air Force was reportedly unprepared for Iran bombing campaign",
-      "link": "https://www.newsmax.com/newsfront/airforce-iran-war/2026/12/27/id/1280816",
-      "source": "Yahoo Top Stories (World)",
-      "section": "World",
-      "published": "2026-12-27T18:12:44+00:00",
-      "score": 5,
-      "matched": [
-        "war(+3)"
-      ]
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-27T17:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "ai(+3)"
-      ]
-    },
-    {
-      "title": "How China’s EVs became an existential threat to the US",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "section": "Tech",
-      "published": "2026-12-27T12:00:00+00:00",
-      "score": 5,
-      "matched": [
-        "policy(+3)"
-      ]
-    },
-    {
-      "title": "How Rashford gave Man Utd something different in number nine role",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+      "title": "Sunderland great Kerr dies aged 79",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport (Sports)",
       "section": "Sports",
-      "published": "2026-12-27T23:21:05+00:00",
+      "published": "2026-12-28T15:41:22+00:00",
       "score": 4,
-      "matched": [
-        "football(+1)",
-        "manchester united(+1)"
-      ]
-    },
-    {
-      "title": "Should Arsenal's goal have been ruled out for handball?",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T23:01:18+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "arsenal(+1)"
-      ]
-    },
-    {
-      "title": "Arsenal goal was handball - Frank",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T21:50:12+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "arsenal(+1)"
-      ]
-    },
-    {
-      "title": "Arteta unhappy with 'messy' Arsenal performance",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T21:50:09+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "arsenal(+1)"
-      ]
-    },
-    {
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T21:32:23+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "manchester united(+1)"
-      ]
-    },
-    {
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T21:30:29+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "manchester united(+1)"
-      ]
-    },
-    {
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T21:11:37+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "manchester united(+1)"
-      ]
-    },
-    {
-      "title": "Pochettino 'so happy' with win over Forest",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T19:14:52+00:00",
-      "score": 4,
-      "matched": [
-        "football(+1)",
-        "manchester united(+1)"
-      ]
-    },
-    {
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-27T16:00:00+00:00",
-      "score": 4,
-      "matched": [
-        "startup(+2)"
-      ]
-    },
-    {
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "section": "Tech",
-      "published": "2026-12-27T15:00:00+00:00",
-      "score": 4,
-      "matched": [
-        "startup(+2)"
-      ]
-    },
-    {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "section": "Tech",
-      "published": "2026-12-27T14:00:00+00:00",
-      "score": 4,
-      "matched": [
-        "who(+2)"
-      ]
-    },
-    {
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T16:20:12+00:00",
-      "score": 3,
       "matched": [
         "football(+1)"
       ]
     },
     {
-      "title": "Commanders keep play-off hopes alive as Bengals win",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T10:44:03+00:00",
-      "score": 3,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "Five WSL players we should all know about for 2027",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport (Sports)",
-      "section": "Sports",
-      "published": "2026-12-27T08:35:14+00:00",
-      "score": 3,
-      "matched": [
-        "football(+1)"
-      ]
-    },
-    {
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
       "source": "TechCrunch",
       "section": "Tech",
-      "published": "2026-12-27T22:00:00+00:00",
-      "score": 2,
+      "published": "2026-12-28T14:04:00+00:00",
+      "score": 3,
       "matched": []
     },
     {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "The Verge",
       "section": "Tech",
-      "published": "2026-12-27T17:18:49+00:00",
-      "score": 2,
+      "published": "2026-12-28T14:00:00+00:00",
+      "score": 3,
       "matched": []
     }
   ]
